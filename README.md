@@ -2,14 +2,14 @@
 
 This is a non-official extended LTS bindings support for node-sass in case you need to increase a Node.js version for whatever reason on your project.
 
-It currently supports Node 22 / 24 on Ubuntu and Windows on top of already supported Node 16 / 18 / 20.
+It currently supports Node 22 / 24 / 26 on Ubuntu and Windows on top of already supported Node 16 / 18 / 20.
 
 Install through package.json devDependencies:
 `"node-sass": "git+https://github.com/HydraOrc/node-sass"`
 
 Or you can copy binding.node from corresponding vendor folder into your node_modules vendor folder for node-sass.
 
-Keywords: node-sass, Node.js, Node 22, Node 24, support
+Keywords: node-sass, Node.js, Node 22, Node 24, Node 26, support
 
 ## Node version support policy
 
@@ -21,6 +21,7 @@ Below is a quick guide for minimum and maximum supported versions of node-sass:
 
 NodeJS  | Supported node-sass version | Node Module
 --------|-----------------------------|------------
+Node 26 | 9.0+                        | 147
 Node 24 | 9.0+                        | 137
 Node 22 | 9.0+                        | 127
 Node 20 | 9.0+                        | 115
