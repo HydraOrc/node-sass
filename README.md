@@ -3,6 +3,7 @@
 This is a non-official extended LTS bindings support for node-sass in case you need to increase a Node.js version for whatever reason on your project.
 
 It currently supports Node 22 / 24 / 26 on Ubuntu and Windows on top of already supported Node 16 / 18 / 20.
+
 Mac workability is also tested, but not officialy guaranteed.
 
 Install through package.json devDependencies:
